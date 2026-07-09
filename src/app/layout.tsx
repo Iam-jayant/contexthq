@@ -19,6 +19,9 @@ export const metadata: Metadata = {
   title: "ContextHQ — AI-Ready Context Layer for On-Chain Data",
   description:
     "Turn raw blockchain data into structured intelligence. Verified wallet context across 100+ chains, ready for humans and AI agents.",
+  icons: {
+    icon: "/logo.png",
+  },
   keywords: [
     "wallet context",
     "on-chain AI",
