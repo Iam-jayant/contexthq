@@ -131,7 +131,7 @@ const prompt = \`Analyze this wallet: \${JSON.stringify(context)}\`;`}</pre>
       "command": "npx",
       "args": ["@contexthq/mcp-server"],
       "env": {
-        "CONTEXTHQ_API_URL": "http://localhost:3000",
+        "CONTEXTHQ_API_URL": "https://contexthq.vercel.app",
         "CONTEXTHQ_API_KEY": "ctx_live_your_key"
       }
     }

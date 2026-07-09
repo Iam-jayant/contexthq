@@ -1,13 +1,12 @@
 <pre align="center">
- ██████   ██████  ███    ██ ████████ ███████  ██    ██ ████████ ██   ██  ██████  
-██       ██    ██ ████   ██    ██    ██        ██  ██     ██    ██   ██ ██    ██ 
-██       ██    ██ ██ ██  ██    ██    █████      ████      ██    ███████ ██    ██ 
-██       ██    ██ ██  ██ ██    ██    ██        ██  ██     ██    ██   ██ ██ ▄▄ ██ 
- ██████   ██████  ██   ████    ██    ███████  ██    ██    ██    ██   ██  ██████  
+ ██████  ██████  ███    ██ ████████ ███████  ██    ██ ████████ ██   ██  ██████  
+ ██      ██  ██  ████   ██    ██    ██        ██  ██     ██    ██   ██ ██    ██    
+ ██      ██  ██  ██ ██  ██    ██    █████      ████      ██    ███████ ██    ██ 
+ ██      ██  ██  ██  ██ ██    ██    ██        ██  ██     ██    ██   ██ ██ ▄▄ ██ 
+ ██████  ██████  ██   ████    ██    ███████  ██    ██    ██    ██   ██  ██████  
                                                                             ▀▀ 
 </pre>
 
-<h1 align="center">ContextHQ</h1>
 <p align="center"><strong>AI-Ready Context Layer for On-Chain Data</strong></p>
 
 ---
@@ -91,7 +90,7 @@ npm install @contexthq/sdk
 ```typescript
 import { ContextHQ } from '@contexthq/sdk';
 
-const ctx = new ContextHQ({ apiKey: 'ctx_dev_test_key', baseUrl: 'http://localhost:3000' });
+const ctx = new ContextHQ({ apiKey: 'ctx_dev_test_key', baseUrl: 'https://contexthq.vercel.app' });
 const context = await ctx.getContext('vitalik.eth');
 console.log(context.summary.identity); // DeFi Power User
 ```
@@ -105,7 +104,7 @@ Mount as an MCP server in Cursor, Claude Desktop, or Windsurf:
       "command": "npx",
       "args": ["-y", "@contexthq/mcp-server"],
       "env": {
-        "CONTEXTHQ_API_URL": "http://localhost:3000",
+        "CONTEXTHQ_API_URL": "https://contexthq.vercel.app",
         "CONTEXTHQ_API_KEY": "ctx_dev_test_key"
       }
     }

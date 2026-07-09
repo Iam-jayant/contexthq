@@ -17,7 +17,7 @@ export class ContextHQ {
       throw new Error("ContextHQ: apiKey is required");
     }
     this.apiKey = config.apiKey;
-    this.baseUrl = (config.baseUrl || "https://contexthq.dev").replace(
+    this.baseUrl = (config.baseUrl || "https://contexthq.vercel.app").replace(
       /\/$/,
       ""
     );

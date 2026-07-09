@@ -7,7 +7,7 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { z } from "zod";
 
-const API_URL = process.env.CONTEXTHQ_API_URL || "http://localhost:3000";
+const API_URL = process.env.CONTEXTHQ_API_URL || "https://contexthq.vercel.app";
 const API_KEY = process.env.CONTEXTHQ_API_KEY || "";
 
 async function fetchContext(address: string): Promise<any> {

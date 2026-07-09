@@ -10,7 +10,7 @@ Connect AI agents (Claude, Cursor, Windsurf, etc.) directly to structured wallet
 
 | Variable | Required | Description |
 |---|---|---|
-| `CONTEXTHQ_API_URL` | Yes | ContextHQ API base URL (e.g., `http://localhost:3000`) |
+| `CONTEXTHQ_API_URL` | Yes | ContextHQ API base URL (e.g., `https://contexthq.vercel.app`) |
 | `CONTEXTHQ_API_KEY` | Yes | Your ContextHQ API key |
 
 ### Claude Desktop Configuration
@@ -24,7 +24,7 @@ Add to `claude_desktop_config.json`:
       "command": "npx",
       "args": ["@contexthq/mcp-server"],
       "env": {
-        "CONTEXTHQ_API_URL": "http://localhost:3000",
+        "CONTEXTHQ_API_URL": "https://contexthq.vercel.app",
         "CONTEXTHQ_API_KEY": "your_api_key"
       }
     }
